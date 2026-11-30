@@ -10,10 +10,12 @@
  "video_count": 668,
  "shorts_detection": "playlist",
  "last_full_scan_at": "2026-11-30T15:00:43Z",
- "last_run_at": "2026-11-30T18:00:39Z",
+ "last_run_at": "2026-11-30T19:00:40Z",
  "settings": {
   "early_days": 7,
   "early_interval_hours": 1,
+  "mid_days": 30,
+  "mid_interval_hours": 3,
   "late_interval_hours": 12,
   "timezone_offset_hours": 9
  }
