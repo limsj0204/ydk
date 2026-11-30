@@ -157,10 +157,12 @@ def read_snapshots(d: Path, video_id: str) -> list[tuple[datetime, int]]:
 # ---------------------------------------------------------------- 수집 로직
 
 def interval_for(video: dict, now: datetime, cfg: dict) -> int:
-    """이 영상의 수집 간격(시간)."""
+    """이 영상의 수집 간격(시간): 업로드 후 early_days까지 / mid_days까지 / 그 이후."""
     age = now - parse_time(video["published_at"])
     if age < timedelta(days=cfg["early_days"]):
         return cfg["early_interval_hours"]
+    if cfg.get("mid_days") and age < timedelta(days=cfg["mid_days"]):
+        return cfg["mid_interval_hours"]
     return cfg["late_interval_hours"]
 
 
@@ -427,7 +429,9 @@ def run(api: YouTubeAPI, cfg: dict, now: datetime) -> dict:
     )
     channel["last_run_at"] = fmt_time(now)
     channel["settings"] = {
-        k: cfg.get(k) for k in ("early_days", "early_interval_hours", "late_interval_hours", "timezone_offset_hours")
+        k: cfg.get(k)
+        for k in ("early_days", "early_interval_hours", "mid_days", "mid_interval_hours",
+                  "late_interval_hours", "timezone_offset_hours")
     }
     save_json(d / "channel.json", channel)
     save_json(d / "videos.json", ordered)

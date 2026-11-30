@@ -136,6 +136,17 @@ class CollectTest(unittest.TestCase):
         collect.run(self.api, CFG, datetime(2026, 10, 1, 2, 0, 10, tzinfo=timezone.utc))
         self.assertIn("new1", self.api.requested[-1])
 
+    def test_mid_interval_between_early_and_late(self):
+        cfg = {**CFG, "mid_days": 30, "mid_interval_hours": 3}
+        self.api.published["old1"] = T0 - timedelta(days=10)  # 7~30일: 3시간마다
+        collect.run(self.api, cfg, T0)  # KST 09:17
+        hours = []
+        for h in range(1, 7):  # KST 10시 ~ 15시 정각
+            collect.run(self.api, cfg, datetime(2026, 10, 1, h, 0, 30, tzinfo=timezone.utc))
+            if "old1" in self.api.requested[-1]:
+                hours.append(h + 9)
+        self.assertEqual(hours, [12, 15])  # 3시간 구간(09·12·15시)이 바뀔 때만
+
     def test_switch_to_late_interval_after_early_days(self):
         self.api.published["new1"] = T0 - timedelta(days=6, hours=23)
         collect.run(self.api, CFG, T0)

@@ -5,6 +5,8 @@
   ],
   "early_days": 7,
   "early_interval_hours": 1,
+  "mid_days": 30,
+  "mid_interval_hours": 3,
   "late_interval_hours": 12,
   "timezone_offset_hours": 9,
   "full_scan_interval_hours": 24,
