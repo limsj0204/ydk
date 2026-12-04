@@ -219,8 +219,9 @@ def derived_metrics(d: Path, video: dict) -> dict:
 
 # ---------------------------------------------------------------- 평소 추이(기준선)
 
-# 대시보드 비교 차트와 같은 격자: 7일까지 1시간, 그 뒤 30일까지 12시간 간격 (업로드 후 경과 시간)
-BASELINE_GRID = list(range(0, 169)) + list(range(180, 721, 12))
+# 대시보드 비교 차트와 같은 격자 (업로드 후 경과 시간):
+# 수집 주기에 맞춰 7일까지 1시간, 30일까지 3시간 간격
+BASELINE_GRID = list(range(0, 169)) + list(range(171, 721, 3))
 BASELINE_MIN_VIDEOS = 3          # 이보다 적은 영상만 있는 지점은 기준선을 비운다
 BASELINE_MAX_START_HOURS = 2     # 업로드 후 이 시간 안에 수집을 시작한 영상만 기준선에 쓴다
 

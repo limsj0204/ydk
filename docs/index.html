@@ -759,10 +759,14 @@ function interp(points, x) {
   }
   return null;
 }
-function grid(max, hourlyUntil = 168) {
+// 비교 차트의 가로 격자: 수집 주기에 맞춰 hourlyUntil(7일)까지 1시간, 30일까지 3시간, 그 뒤 12시간 간격.
+// 업로드 시점 기준일 때는 수집기의 BASELINE_GRID와 같은 값이 되어야 평소 범위 띠가 맞물린다.
+function grid(max, hourlyUntil = 168, midUntil = 720) {
   const xs = [];
-  for (let h = 0; h <= Math.min(max, hourlyUntil); h++) xs.push(h);
-  for (let h = Math.ceil((hourlyUntil + 1) / 12) * 12; h <= max; h += 12) xs.push(h);
+  let h = 0;
+  for (; h <= Math.min(max, hourlyUntil); h++) xs.push(h);
+  for (h = hourlyUntil + 3; h <= Math.min(max, midUntil); h += 3) xs.push(h);
+  for (h = Math.ceil((midUntil + 1) / 12) * 12; h <= max; h += 12) xs.push(h);
   return xs;
 }
 // 업로드한 날 0시(한국 시간)부터 업로드 순간까지의 시간
@@ -800,7 +804,7 @@ async function renderCompare() {
   const clock = state.cmpAxis === "clock";
   // 시각 기준이면 늦게 올린 영상도 구간 끝까지 보이도록 하루를 더 그린다.
   const xMax = clock ? state.range + 24 : state.range;
-  const xs = grid(xMax, clock ? 192 : 168);
+  const xs = grid(xMax, clock ? 192 : 168, clock ? 744 : 720);
   const datasets = await Promise.all(entries.map(async ({ v, slot }) => {
     const shift = clock ? uploadClockHours(v) : 0;
     const raw = await loadSeries(v.id);
@@ -824,11 +828,11 @@ async function renderCompare() {
     const pick = (arr) => xs.map((x) => ({ x, y: idx.has(x) ? arr[idx.get(x)] : null }));
     const muted = css("--muted"), band = css("--band");
     datasets.push(
-      { label: "평소 상위 25%", data: pick(bk.p75), isBase: true, isBand: true, fill: "+1", backgroundColor: band,
+      { label: "평소 상위 25%", data: pick(bk.p75), isBase: true, isBand: true, fill: "+1", backgroundColor: band, spanGaps: true,
         borderWidth: 0, pointRadius: 0, pointHoverRadius: 0, order: 100 },
-      { label: "평소 하위 25%", data: pick(bk.p25), isBase: true, isBand: true, fill: false,
+      { label: "평소 하위 25%", data: pick(bk.p25), isBase: true, isBand: true, fill: false, spanGaps: true,
         borderWidth: 0, pointRadius: 0, pointHoverRadius: 0, order: 100 },
-      { label: `평소 (중간값, 영상 ${bk.videos}개)`, data: pick(bk.p50), isBase: true, borderColor: muted, backgroundColor: muted,
+      { label: `평소 (중간값, 영상 ${bk.videos}개)`, data: pick(bk.p50), isBase: true, borderColor: muted, backgroundColor: muted, spanGaps: true,
         borderWidth: 2, pointRadius: 0, pointHoverRadius: 3, order: 99 },
     );
   }
