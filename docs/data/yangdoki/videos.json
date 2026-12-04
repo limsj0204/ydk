@@ -1,5 +1,26 @@
 [
  {
+  "id": "t6_wU0sD9fI",
+  "first_seen_at": "2026-12-04T08:00:40Z",
+  "title": "그 유명한 블루점프 회식자리에 가보았습니다ㄷㄷ",
+  "published_at": "2026-12-04T08:00:24Z",
+  "thumbnail": "https://i.ytimg.com/vi/t6_wU0sD9fI/mqdefault.jpg",
+  "duration_s": 535,
+  "is_short": false,
+  "is_live": false,
+  "status": "active",
+  "last_collected_at": "2026-12-04T08:00:40Z",
+  "latest": {
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  "views_24h_after": null,
+  "views_7d_after": null,
+  "gain_24h": null,
+  "snapshots": 1
+ },
+ {
   "id": "xlvzcgwvpvE",
   "first_seen_at": "2026-11-30T06:00:37Z",
   "title": "역대급 3D로 재데뷔한 버튜버 #shorts",
@@ -9,16 +30,16 @@
   "is_short": true,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-04T07:00:42Z",
+  "last_collected_at": "2026-12-04T08:00:40Z",
   "latest": {
-   "views": 37810,
+   "views": 37893,
    "likes": 2022,
    "comments": 123
   },
   "views_24h_after": 24302,
   "views_7d_after": null,
-  "gain_24h": 2224,
-  "snapshots": 98
+  "gain_24h": 2212,
+  "snapshots": 99
  },
  {
   "id": "4qQVD32oBiE",
@@ -30,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-04T07:00:42Z",
+  "last_collected_at": "2026-12-04T08:00:40Z",
   "latest": {
-   "views": 89887,
-   "likes": 1486,
+   "views": 89961,
+   "likes": 1487,
    "comments": 233
   },
   "views_24h_after": 58616,
   "views_7d_after": null,
-  "gain_24h": 1649,
-  "snapshots": 167
+  "gain_24h": 1723,
+  "snapshots": 168
  },
  {
   "id": "e_cZLwupXZg",
