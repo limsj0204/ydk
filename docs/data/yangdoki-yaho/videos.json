@@ -9,16 +9,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-08T15:00:45Z",
+  "last_collected_at": "2026-12-08T16:00:41Z",
   "latest": {
-   "views": 25701,
-   "likes": 263,
-   "comments": 36
+   "views": 28658,
+   "likes": 280,
+   "comments": 37
   },
   "views_24h_after": null,
   "views_7d_after": null,
   "gain_24h": null,
-  "snapshots": 7
+  "snapshots": 8
  },
  {
   "id": "u3i4abqZy7o",
@@ -30,16 +30,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-08T15:00:45Z",
+  "last_collected_at": "2026-12-08T16:00:41Z",
   "latest": {
-   "views": 16335,
-   "likes": 186,
+   "views": 17811,
+   "likes": 195,
    "comments": 17
   },
   "views_24h_after": null,
   "views_7d_after": null,
   "gain_24h": null,
-  "snapshots": 10
+  "snapshots": 11
  },
  {
   "id": "RdRdDghVu1s",
@@ -51,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-08T15:00:45Z",
+  "last_collected_at": "2026-12-08T16:00:41Z",
   "latest": {
-   "views": 11334,
+   "views": 11465,
    "likes": 104,
    "comments": 19
   },
   "views_24h_after": 9043,
   "views_7d_after": null,
-  "gain_24h": 4232,
-  "snapshots": 35
+  "gain_24h": 4251,
+  "snapshots": 36
  },
  {
   "id": "C5JMNMUufHY",
@@ -72,16 +72,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-08T15:00:45Z",
+  "last_collected_at": "2026-12-08T16:00:41Z",
   "latest": {
-   "views": 70854,
-   "likes": 503,
+   "views": 71079,
+   "likes": 505,
    "comments": 47
   },
   "views_24h_after": 51369,
   "views_7d_after": null,
-  "gain_24h": 12375,
-  "snapshots": 55
+  "gain_24h": 11892,
+  "snapshots": 56
  },
  {
   "id": "Mm3kPRhFHwM",
@@ -93,16 +93,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-08T15:00:45Z",
+  "last_collected_at": "2026-12-08T16:00:41Z",
   "latest": {
-   "views": 68087,
-   "likes": 872,
+   "views": 68384,
+   "likes": 875,
    "comments": 78
   },
   "views_24h_after": 43110,
   "views_7d_after": null,
-  "gain_24h": 3994,
-  "snapshots": 82
+  "gain_24h": 4089,
+  "snapshots": 83
  },
  {
   "id": "AIe1XWcm_A4",
