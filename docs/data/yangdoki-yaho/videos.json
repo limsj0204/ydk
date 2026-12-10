@@ -1,5 +1,26 @@
 [
  {
+  "id": "PZQKr7w1iO4",
+  "first_seen_at": "2026-12-10T07:00:40Z",
+  "title": "몰입감 지리는 양도끼와 탐랑의 이누야샤 더빙",
+  "published_at": "2026-12-10T07:00:18Z",
+  "thumbnail": "https://i.ytimg.com/vi/PZQKr7w1iO4/mqdefault.jpg",
+  "duration_s": 102,
+  "is_short": false,
+  "is_live": false,
+  "status": "active",
+  "last_collected_at": "2026-12-10T07:00:40Z",
+  "latest": {
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  "views_24h_after": null,
+  "views_7d_after": null,
+  "gain_24h": null,
+  "snapshots": 1
+ },
+ {
   "id": "yTaGnG-we30",
   "first_seen_at": "2026-12-09T05:00:39Z",
   "title": "제갈금자에게 술로 덤비는 양도끼",
@@ -9,16 +30,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-10T06:00:47Z",
+  "last_collected_at": "2026-12-10T07:00:40Z",
   "latest": {
-   "views": 12747,
+   "views": 12851,
    "likes": 147,
    "comments": 12
   },
   "views_24h_after": 12613,
   "views_7d_after": null,
-  "gain_24h": 12063,
-  "snapshots": 26
+  "gain_24h": 11700,
+  "snapshots": 27
  },
  {
   "id": "SfawTkmrr-o",
@@ -30,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-10T06:00:47Z",
+  "last_collected_at": "2026-12-10T07:00:40Z",
   "latest": {
-   "views": 52658,
-   "likes": 420,
+   "views": 52777,
+   "likes": 421,
    "comments": 52
   },
   "views_24h_after": 43970,
   "views_7d_after": null,
-  "gain_24h": 9963,
-  "snapshots": 46
+  "gain_24h": 9352,
+  "snapshots": 47
  },
  {
   "id": "u3i4abqZy7o",
@@ -51,16 +72,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-10T06:00:47Z",
+  "last_collected_at": "2026-12-10T07:00:40Z",
   "latest": {
-   "views": 29748,
-   "likes": 272,
+   "views": 29799,
+   "likes": 273,
    "comments": 20
   },
   "views_24h_after": 24778,
   "views_7d_after": null,
-  "gain_24h": 4625,
-  "snapshots": 49
+  "gain_24h": 4331,
+  "snapshots": 50
  },
  {
   "id": "RdRdDghVu1s",
@@ -72,16 +93,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-10T06:00:47Z",
+  "last_collected_at": "2026-12-10T07:00:40Z",
   "latest": {
-   "views": 13552,
+   "views": 13557,
    "likes": 125,
    "comments": 23
   },
   "views_24h_after": 9043,
   "views_7d_after": null,
-  "gain_24h": 1045,
-  "snapshots": 74
+  "gain_24h": 891,
+  "snapshots": 75
  },
  {
   "id": "C5JMNMUufHY",
@@ -93,16 +114,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-10T06:00:47Z",
+  "last_collected_at": "2026-12-10T07:00:40Z",
   "latest": {
-   "views": 81340,
+   "views": 81481,
    "likes": 537,
    "comments": 50
   },
   "views_24h_after": 51369,
   "views_7d_after": null,
-  "gain_24h": 6474,
-  "snapshots": 94
+  "gain_24h": 5512,
+  "snapshots": 95
  },
  {
   "id": "Mm3kPRhFHwM",
@@ -114,16 +135,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-10T06:00:47Z",
+  "last_collected_at": "2026-12-10T07:00:40Z",
   "latest": {
-   "views": 73416,
+   "views": 73473,
    "likes": 930,
    "comments": 80
   },
   "views_24h_after": 43110,
   "views_7d_after": null,
-  "gain_24h": 2718,
-  "snapshots": 121
+  "gain_24h": 2604,
+  "snapshots": 122
  },
  {
   "id": "AIe1XWcm_A4",
