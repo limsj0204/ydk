@@ -9,16 +9,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-12T09:00:38Z",
+  "last_collected_at": "2026-12-12T10:00:36Z",
   "latest": {
-   "views": 9956,
-   "likes": 101,
+   "views": 10142,
+   "likes": 102,
    "comments": 18
   },
   "views_24h_after": 7531,
   "views_7d_after": null,
-  "gain_24h": 2042,
-  "snapshots": 51
+  "gain_24h": 1942,
+  "snapshots": 52
  },
  {
   "id": "yTaGnG-we30",
@@ -30,16 +30,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-12T09:00:38Z",
+  "last_collected_at": "2026-12-12T10:00:36Z",
   "latest": {
-   "views": 14458,
+   "views": 14488,
    "likes": 157,
    "comments": 12
   },
   "views_24h_after": 12613,
   "views_7d_after": null,
-  "gain_24h": 285,
-  "snapshots": 77
+  "gain_24h": 314,
+  "snapshots": 78
  },
  {
   "id": "SfawTkmrr-o",
@@ -51,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-12T09:00:38Z",
+  "last_collected_at": "2026-12-12T10:00:36Z",
   "latest": {
-   "views": 54379,
+   "views": 54390,
    "likes": 432,
    "comments": 55
   },
   "views_24h_after": 43970,
   "views_7d_after": null,
-  "gain_24h": 412,
-  "snapshots": 97
+  "gain_24h": 387,
+  "snapshots": 98
  },
  {
   "id": "u3i4abqZy7o",
@@ -72,16 +72,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-12T09:00:38Z",
+  "last_collected_at": "2026-12-12T10:00:36Z",
   "latest": {
-   "views": 30767,
+   "views": 30762,
    "likes": 279,
    "comments": 20
   },
   "views_24h_after": 24778,
   "views_7d_after": null,
-  "gain_24h": 437,
-  "snapshots": 100
+  "gain_24h": 421,
+  "snapshots": 101
  },
  {
   "id": "RdRdDghVu1s",
@@ -93,16 +93,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-12T09:00:38Z",
+  "last_collected_at": "2026-12-12T10:00:36Z",
   "latest": {
-   "views": 14155,
-   "likes": 128,
+   "views": 14176,
+   "likes": 129,
    "comments": 25
   },
   "views_24h_after": 9043,
   "views_7d_after": null,
-  "gain_24h": 194,
-  "snapshots": 125
+  "gain_24h": 212,
+  "snapshots": 126
  },
  {
   "id": "C5JMNMUufHY",
@@ -114,16 +114,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-12T09:00:38Z",
+  "last_collected_at": "2026-12-12T10:00:36Z",
   "latest": {
-   "views": 87560,
+   "views": 87631,
    "likes": 561,
    "comments": 50
   },
   "views_24h_after": 51369,
   "views_7d_after": null,
-  "gain_24h": 3193,
-  "snapshots": 145
+  "gain_24h": 3256,
+  "snapshots": 146
  },
  {
   "id": "Mm3kPRhFHwM",
