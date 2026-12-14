@@ -9,16 +9,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-14T21:00:41Z",
+  "last_collected_at": "2026-12-14T22:00:37Z",
   "latest": {
-   "views": 21752,
+   "views": 21802,
    "likes": 253,
    "comments": 39
   },
   "views_24h_after": 18848,
   "views_7d_after": null,
-  "gain_24h": 5524,
-  "snapshots": 40
+  "gain_24h": 5234,
+  "snapshots": 41
  },
  {
   "id": "PZQKr7w1iO4",
@@ -30,16 +30,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-14T21:00:41Z",
+  "last_collected_at": "2026-12-14T22:00:37Z",
   "latest": {
-   "views": 11642,
+   "views": 11666,
    "likes": 113,
    "comments": 18
   },
   "views_24h_after": 7531,
   "views_7d_after": null,
-  "gain_24h": 443,
-  "snapshots": 111
+  "gain_24h": 396,
+  "snapshots": 112
  },
  {
   "id": "yTaGnG-we30",
@@ -51,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-14T21:00:41Z",
+  "last_collected_at": "2026-12-14T22:00:37Z",
   "latest": {
-   "views": 15632,
+   "views": 15631,
    "likes": 163,
    "comments": 12
   },
   "views_24h_after": 12613,
   "views_7d_after": null,
-  "gain_24h": 379,
-  "snapshots": 137
+  "gain_24h": 378,
+  "snapshots": 138
  },
  {
   "id": "SfawTkmrr-o",
@@ -72,16 +72,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-14T21:00:41Z",
+  "last_collected_at": "2026-12-14T22:00:37Z",
   "latest": {
-   "views": 54988,
+   "views": 54997,
    "likes": 437,
    "comments": 55
   },
   "views_24h_after": 43970,
   "views_7d_after": null,
-  "gain_24h": 233,
-  "snapshots": 157
+  "gain_24h": 200,
+  "snapshots": 158
  },
  {
   "id": "u3i4abqZy7o",
@@ -93,16 +93,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-14T21:00:41Z",
+  "last_collected_at": "2026-12-14T22:00:37Z",
   "latest": {
-   "views": 31486,
+   "views": 31496,
    "likes": 288,
    "comments": 20
   },
   "views_24h_after": 24778,
   "views_7d_after": null,
-  "gain_24h": 129,
-  "snapshots": 160
+  "gain_24h": 135,
+  "snapshots": 161
  },
  {
   "id": "RdRdDghVu1s",
