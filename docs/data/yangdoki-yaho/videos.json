@@ -1,5 +1,26 @@
 [
  {
+  "id": "EPd1WU3Y_nk",
+  "first_seen_at": "2026-12-22T05:00:28Z",
+  "title": "언제나 변함없는 양도끼",
+  "published_at": "2026-12-22T05:00:20Z",
+  "thumbnail": "https://i.ytimg.com/vi/EPd1WU3Y_nk/mqdefault.jpg",
+  "duration_s": 36,
+  "is_short": false,
+  "is_live": false,
+  "status": "active",
+  "last_collected_at": "2026-12-22T05:00:28Z",
+  "latest": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "views_24h_after": null,
+  "views_7d_after": null,
+  "gain_24h": null,
+  "snapshots": 1
+ },
+ {
   "id": "3KWj9jJdhEg",
   "first_seen_at": "2026-12-19T08:00:32Z",
   "title": "강남표 우마이봉밥 직접 먹어본 양도끼",
@@ -9,7 +30,7 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-22T04:00:28Z",
+  "last_collected_at": "2026-12-22T05:00:28Z",
   "latest": {
    "views": 15432,
    "likes": 139,
@@ -18,7 +39,7 @@
   "views_24h_after": 14069,
   "views_7d_after": null,
   "gain_24h": 325,
-  "snapshots": 69
+  "snapshots": 70
  },
  {
   "id": "etjDlw89xQw",
@@ -30,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-22T04:00:28Z",
+  "last_collected_at": "2026-12-22T05:00:28Z",
   "latest": {
-   "views": 61168,
+   "views": 61169,
    "likes": 437,
    "comments": 36
   },
   "views_24h_after": 44423,
   "views_7d_after": null,
-  "gain_24h": 241,
-  "snapshots": 143
+  "gain_24h": 242,
+  "snapshots": 144
  },
  {
   "id": "e47liKIetHs",
