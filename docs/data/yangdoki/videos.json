@@ -1,5 +1,26 @@
 [
  {
+  "id": "7wHmDRRjXKo",
+  "first_seen_at": "2026-12-23T09:00:35Z",
+  "title": "요즘 게임은 땀 닦는 것까지 구현되어 있구나..",
+  "published_at": "2026-12-23T08:33:06Z",
+  "thumbnail": "https://i.ytimg.com/vi/7wHmDRRjXKo/mqdefault.jpg",
+  "duration_s": 510,
+  "is_short": false,
+  "is_live": false,
+  "status": "active",
+  "last_collected_at": "2026-12-23T09:00:35Z",
+  "latest": {
+   "views": 179,
+   "likes": 23,
+   "comments": 5
+  },
+  "views_24h_after": null,
+  "views_7d_after": null,
+  "gain_24h": null,
+  "snapshots": 1
+ },
+ {
   "id": "g909z4wDabk",
   "first_seen_at": "2026-12-21T10:00:34Z",
   "title": "오타쿠 환장하게 만들었던 화제의 그 게임이 나왔습니다ㄷㄷ",
@@ -9,16 +30,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T08:00:31Z",
+  "last_collected_at": "2026-12-23T09:00:35Z",
   "latest": {
-   "views": 21411,
-   "likes": 237,
+   "views": 21490,
+   "likes": 238,
    "comments": 27
   },
   "views_24h_after": 17634,
   "views_7d_after": null,
-  "gain_24h": 4298,
-  "snapshots": 47
+  "gain_24h": 4146,
+  "snapshots": 48
  },
  {
   "id": "r35itfiUaBM",
@@ -30,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T06:00:31Z",
+  "last_collected_at": "2026-12-23T09:00:35Z",
   "latest": {
-   "views": 83381,
-   "likes": 953,
+   "views": 83752,
+   "likes": 956,
    "comments": 306
   },
   "views_24h_after": 51528,
   "views_7d_after": 81729,
-  "gain_24h": 1814,
-  "snapshots": 175
+  "gain_24h": 1937,
+  "snapshots": 176
  },
  {
   "id": "zjN0MhXnUWg",
@@ -51,16 +72,16 @@
   "is_short": true,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T06:00:31Z",
+  "last_collected_at": "2026-12-23T09:00:35Z",
   "latest": {
-   "views": 60235,
-   "likes": 2176,
+   "views": 60252,
+   "likes": 2179,
    "comments": 112
   },
   "views_24h_after": 45532,
   "views_7d_after": 57805,
-  "gain_24h": 515,
-  "snapshots": 200
+  "gain_24h": 448,
+  "snapshots": 201
  },
  {
   "id": "JZKWzhDzVM8",
@@ -72,16 +93,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T06:00:31Z",
+  "last_collected_at": "2026-12-23T09:00:35Z",
   "latest": {
-   "views": 119810,
-   "likes": 1332,
+   "views": 120077,
+   "likes": 1334,
    "comments": 137
   },
   "views_24h_after": 46190,
   "views_7d_after": 110541,
-  "gain_24h": 636,
-  "snapshots": 216
+  "gain_24h": 910,
+  "snapshots": 217
  },
  {
   "id": "t6_wU0sD9fI",
@@ -93,16 +114,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T06:00:31Z",
+  "last_collected_at": "2026-12-23T09:00:35Z",
   "latest": {
-   "views": 109207,
-   "likes": 1171,
+   "views": 109245,
+   "likes": 1172,
    "comments": 78
   },
   "views_24h_after": 67641,
   "views_7d_after": 97189,
-  "gain_24h": 470,
-  "snapshots": 264
+  "gain_24h": 400,
+  "snapshots": 265
  },
  {
   "id": "xlvzcgwvpvE",
@@ -114,16 +135,16 @@
   "is_short": true,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T06:00:31Z",
+  "last_collected_at": "2026-12-23T09:00:35Z",
   "latest": {
-   "views": 61088,
+   "views": 61111,
    "likes": 2554,
    "comments": 144
   },
   "views_24h_after": 24302,
   "views_7d_after": 45501,
-  "gain_24h": 440,
-  "snapshots": 297
+  "gain_24h": 402,
+  "snapshots": 298
  },
  {
   "id": "4qQVD32oBiE",
@@ -135,16 +156,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T06:00:31Z",
+  "last_collected_at": "2026-12-23T09:00:35Z",
   "latest": {
-   "views": 98574,
+   "views": 98592,
    "likes": 1573,
    "comments": 242
   },
   "views_24h_after": 58616,
   "views_7d_after": 90024,
-  "gain_24h": 160,
-  "snapshots": 320
+  "gain_24h": 177,
+  "snapshots": 321
  },
  {
   "id": "e_cZLwupXZg",
@@ -156,16 +177,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T06:00:31Z",
+  "last_collected_at": "2026-12-23T09:00:35Z",
   "latest": {
-   "views": 189833,
-   "likes": 2791,
+   "views": 190114,
+   "likes": 2792,
    "comments": 324
   },
   "views_24h_after": 29588,
   "views_7d_after": 112147,
-  "gain_24h": 2198,
-  "snapshots": 327
+  "gain_24h": 2171,
+  "snapshots": 328
  },
  {
   "id": "nQOHupZ4GCI",
