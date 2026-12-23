@@ -9,16 +9,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T11:00:33Z",
+  "last_collected_at": "2026-12-23T12:00:32Z",
   "latest": {
-   "views": 957,
-   "likes": 68,
+   "views": 1570,
+   "likes": 80,
    "comments": 13
   },
   "views_24h_after": null,
   "views_7d_after": null,
   "gain_24h": null,
-  "snapshots": 3
+  "snapshots": 4
  },
  {
   "id": "g909z4wDabk",
@@ -30,16 +30,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T11:00:33Z",
+  "last_collected_at": "2026-12-23T12:00:32Z",
   "latest": {
-   "views": 21715,
+   "views": 21803,
    "likes": 239,
    "comments": 27
   },
   "views_24h_after": 17634,
   "views_7d_after": null,
-  "gain_24h": 3688,
-  "snapshots": 50
+  "gain_24h": 3525,
+  "snapshots": 51
  },
  {
   "id": "r35itfiUaBM",
@@ -51,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T09:00:35Z",
+  "last_collected_at": "2026-12-23T12:00:32Z",
   "latest": {
-   "views": 83752,
+   "views": 84097,
    "likes": 956,
-   "comments": 306
+   "comments": 307
   },
   "views_24h_after": 51528,
   "views_7d_after": 81729,
-  "gain_24h": 1937,
-  "snapshots": 176
+  "gain_24h": 2029,
+  "snapshots": 177
  },
  {
   "id": "zjN0MhXnUWg",
@@ -72,16 +72,16 @@
   "is_short": true,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T09:00:35Z",
+  "last_collected_at": "2026-12-23T12:00:32Z",
   "latest": {
-   "views": 60252,
+   "views": 60253,
    "likes": 2179,
    "comments": 112
   },
   "views_24h_after": 45532,
   "views_7d_after": 57805,
-  "gain_24h": 448,
-  "snapshots": 201
+  "gain_24h": 356,
+  "snapshots": 202
  },
  {
   "id": "JZKWzhDzVM8",
@@ -93,16 +93,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T09:00:35Z",
+  "last_collected_at": "2026-12-23T12:00:32Z",
   "latest": {
-   "views": 120077,
+   "views": 120070,
    "likes": 1334,
    "comments": 137
   },
   "views_24h_after": 46190,
   "views_7d_after": 110541,
-  "gain_24h": 910,
-  "snapshots": 217
+  "gain_24h": 702,
+  "snapshots": 218
  },
  {
   "id": "t6_wU0sD9fI",
@@ -114,16 +114,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T09:00:35Z",
+  "last_collected_at": "2026-12-23T12:00:32Z",
   "latest": {
-   "views": 109245,
+   "views": 109334,
    "likes": 1172,
    "comments": 78
   },
   "views_24h_after": 67641,
   "views_7d_after": 97189,
-  "gain_24h": 400,
-  "snapshots": 265
+  "gain_24h": 419,
+  "snapshots": 266
  },
  {
   "id": "xlvzcgwvpvE",
@@ -135,16 +135,16 @@
   "is_short": true,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T09:00:35Z",
+  "last_collected_at": "2026-12-23T12:00:32Z",
   "latest": {
-   "views": 61111,
+   "views": 61138,
    "likes": 2554,
    "comments": 144
   },
   "views_24h_after": 24302,
   "views_7d_after": 45501,
-  "gain_24h": 402,
-  "snapshots": 298
+  "gain_24h": 350,
+  "snapshots": 299
  },
  {
   "id": "4qQVD32oBiE",
@@ -156,16 +156,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T09:00:35Z",
+  "last_collected_at": "2026-12-23T12:00:32Z",
   "latest": {
-   "views": 98592,
+   "views": 98615,
    "likes": 1573,
    "comments": 242
   },
   "views_24h_after": 58616,
   "views_7d_after": 90024,
-  "gain_24h": 177,
-  "snapshots": 321
+  "gain_24h": 172,
+  "snapshots": 322
  },
  {
   "id": "e_cZLwupXZg",
@@ -177,16 +177,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-23T09:00:35Z",
+  "last_collected_at": "2026-12-23T12:00:32Z",
   "latest": {
-   "views": 190114,
-   "likes": 2792,
+   "views": 190513,
+   "likes": 2794,
    "comments": 324
   },
   "views_24h_after": 29588,
   "views_7d_after": 112147,
-  "gain_24h": 2171,
-  "snapshots": 328
+  "gain_24h": 2218,
+  "snapshots": 329
  },
  {
   "id": "nQOHupZ4GCI",
