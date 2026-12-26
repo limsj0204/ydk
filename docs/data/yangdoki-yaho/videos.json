@@ -1,5 +1,26 @@
 [
  {
+  "id": "dovKQdFHcQ8",
+  "first_seen_at": "2026-12-26T05:00:29Z",
+  "title": "양도끼의 패션 센스에 경악하는 모구구",
+  "published_at": "2026-12-26T05:00:14Z",
+  "thumbnail": "https://i.ytimg.com/vi/dovKQdFHcQ8/mqdefault.jpg",
+  "duration_s": 164,
+  "is_short": false,
+  "is_live": false,
+  "status": "active",
+  "last_collected_at": "2026-12-26T05:00:29Z",
+  "latest": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "views_24h_after": null,
+  "views_7d_after": null,
+  "gain_24h": null,
+  "snapshots": 1
+ },
+ {
   "id": "EPd1WU3Y_nk",
   "first_seen_at": "2026-12-22T05:00:28Z",
   "title": "언제나 변함없는 양도끼",
@@ -9,16 +30,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-26T04:00:32Z",
+  "last_collected_at": "2026-12-26T05:00:29Z",
   "latest": {
-   "views": 8017,
+   "views": 8019,
    "likes": 143,
    "comments": 11
   },
   "views_24h_after": 6624,
   "views_7d_after": null,
-  "gain_24h": 209,
-  "snapshots": 96
+  "gain_24h": 187,
+  "snapshots": 97
  },
  {
   "id": "3KWj9jJdhEg",
@@ -30,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-26T04:00:32Z",
+  "last_collected_at": "2026-12-26T05:00:29Z",
   "latest": {
-   "views": 16272,
+   "views": 16277,
    "likes": 146,
    "comments": 18
   },
   "views_24h_after": 14069,
   "views_7d_after": null,
-  "gain_24h": 120,
-  "snapshots": 165
+  "gain_24h": 125,
+  "snapshots": 166
  },
  {
   "id": "etjDlw89xQw",
