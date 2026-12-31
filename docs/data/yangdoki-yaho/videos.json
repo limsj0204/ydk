@@ -1,5 +1,26 @@
 [
  {
+  "id": "MxzTCqAmjdw",
+  "first_seen_at": "2026-12-31T05:00:46Z",
+  "title": "모구구가 타준 소맥의 비밀을 알게 된 제갈금자",
+  "published_at": "2026-12-31T05:00:13Z",
+  "thumbnail": "https://i.ytimg.com/vi/MxzTCqAmjdw/mqdefault.jpg",
+  "duration_s": 143,
+  "is_short": false,
+  "is_live": false,
+  "status": "active",
+  "last_collected_at": "2026-12-31T05:00:46Z",
+  "latest": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "views_24h_after": null,
+  "views_7d_after": null,
+  "gain_24h": null,
+  "snapshots": 1
+ },
+ {
   "id": "a37s2h2bfW4",
   "first_seen_at": "2026-12-28T06:00:33Z",
   "title": "크리스마스 이브에 유부남에게 닉네임 강매당한 버튜버",
@@ -9,7 +30,7 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-31T04:00:29Z",
+  "last_collected_at": "2026-12-31T05:00:46Z",
   "latest": {
    "views": 30197,
    "likes": 154,
@@ -17,8 +38,8 @@
   },
   "views_24h_after": 25561,
   "views_7d_after": null,
-  "gain_24h": 686,
-  "snapshots": 71
+  "gain_24h": 467,
+  "snapshots": 72
  },
  {
   "id": "dovKQdFHcQ8",
@@ -30,16 +51,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2026-12-31T04:00:29Z",
+  "last_collected_at": "2026-12-31T05:00:46Z",
   "latest": {
-   "views": 17498,
+   "views": 17597,
    "likes": 140,
    "comments": 16
   },
   "views_24h_after": 11976,
   "views_7d_after": null,
-  "gain_24h": 817,
-  "snapshots": 120
+  "gain_24h": 925,
+  "snapshots": 121
  },
  {
   "id": "EPd1WU3Y_nk",
