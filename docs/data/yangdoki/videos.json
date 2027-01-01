@@ -9,16 +9,16 @@
   "is_short": false,
   "is_live": false,
   "status": "active",
-  "last_collected_at": "2027-01-01T22:00:24Z",
+  "last_collected_at": "2027-01-01T23:00:26Z",
   "latest": {
-   "views": 47078,
+   "views": 47157,
    "likes": 667,
    "comments": 43
   },
   "views_24h_after": 34334,
   "views_7d_after": null,
-  "gain_24h": 2971,
-  "snapshots": 87
+  "gain_24h": 2952,
+  "snapshots": 88
  },
  {
   "id": "7wHmDRRjXKo",
